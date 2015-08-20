@@ -38,3 +38,4 @@ Results in `$image_html` being set to:
 ```
 # Notes
 * No error checking is performed, if the settings are invalid or missing the function will return mal-formed or invalid markup.
+* Foundation and Interchange must both be active for an image to show.
