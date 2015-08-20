@@ -1,0 +1,1 @@
+Create page that explains why JSON is used to store settings.
