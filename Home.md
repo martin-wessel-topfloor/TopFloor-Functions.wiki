@@ -13,5 +13,8 @@ Given a module name and data options searches the active template and then the m
 ## tf_functions_add_css
 Given a module name and data options searches the active template and then the module directory for a CSS file named module.css and uses `drupal_add_css` to add the file to the page.
 
+## tf_functions_field_get_items_value
+Parse through a field's values and return an array of the values of a single key:value pair.  Uses Drupal's field_get_items to get raw values.
+
 ## _tf_functions_get_file_path
 An internal function that when given a module name and file type, searches the active theme and module folder for a file named $module.$type. Returns file path for a file saved anywhere in the active theme directory and if not found saved anywhere in $module. directory.
